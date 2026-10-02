@@ -1,5 +1,7 @@
 # A SCALING STUDY FOR FMRI FOUNDATION MODELS
 
+[See more of our team's work](https://fmriatlas.com/).
+
 NeuroJEPA: pretrained fMRI encoders, feature extraction, and downstream evaluation.
 
 ## Install
