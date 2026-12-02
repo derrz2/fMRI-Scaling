@@ -4,6 +4,8 @@
 
 NeuroJEPA: pretrained fMRI encoders, feature extraction, and downstream evaluation.
 
+[![Figure 3: Training trajectories and data–model-size relationships during training.](assets/fig3.jpg)](assets/fig3.jpg)
+
 ## Install
 
 Linux / Python 3.10. Run from the repository root:
