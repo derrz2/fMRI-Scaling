@@ -1,10 +1,12 @@
-# A SCALING STUDY FOR FMRI FOUNDATION MODELS
+![A Scaling Study for fMRI Foundation Models](assets/header.svg)
 
-[See more of our team's work](https://fmriatlas.com/).
+<p align="left"><a href="https://arxiv.org/abs/2609.27232"><img src="assets/link-paper.svg" width="86" height="34" alt="Paper ↗"></a> <a href="https://derrz2.github.io/"><img src="assets/link-personal-website.svg" width="178" height="34" alt="Personal website"></a> <a href="https://fmriatlas.com/"><img src="assets/link-team.svg" width="187" height="34" alt="More from our team ↗"></a> <a href="#install"><img src="assets/link-quick-start.svg" width="118" height="34" alt="Quick start ↓"></a></p>
 
 NeuroJEPA: pretrained fMRI encoders, feature extraction, and downstream evaluation.
 
 [![Figure 3: Training trajectories and data–model-size relationships during training.](assets/fig3.jpg)](assets/fig3.jpg)
+
+<p align="center"><sub>Figure 3 · Training trajectories and data–model-size relationships. Click to view the full-resolution figure.</sub></p>
 
 ## Install
 
