@@ -130,7 +130,7 @@ python pretrain.py --config configs/pretrain_example.yaml --output_dir outputs/p
 
 ---
 
-[Third-party notices](THIRD_PARTY_NOTICES.md) · Project-wide license and paper citation pending.
+[Third-party notices](THIRD_PARTY_NOTICES.md) · Project-wide license pending.
 
 <a id="repository-layout"></a>
 
@@ -160,4 +160,24 @@ fMRI-Scaling/
 ├── LICENSES/          # Retained third-party license text
 ├── pretrain.py        # Pretraining entry point
 └── finetune.py        # Downstream probing and fine-tuning entry point
+```
+
+<a id="citation"></a>
+
+### <img src="assets/section-9.svg" width="540" height="36" alt="Citation">
+
+If you use this code or the pretrained models in your research, please cite:
+
+```bibtex
+@misc{ye2026scaling,
+  title         = {A Scaling Study for {fMRI} Foundation Models},
+  author        = {Wenhao Ye and Xuanye Pan and Junfeng Xia and
+                   Junxiang Zhang and Junjie Yu and Mo Wang and Quanying Liu},
+  year          = {2026},
+  eprint        = {2609.27232},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2609.27232},
+  url           = {https://arxiv.org/abs/2609.27232}
+}
 ```
