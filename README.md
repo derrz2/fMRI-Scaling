@@ -6,17 +6,13 @@
 
 NeuroJEPA: pretrained fMRI encoders, feature extraction, and downstream evaluation.
 
-| Use the encoder | Evaluate downstream | Train & verify |
-| :--- | :--- | :--- |
-| [Install](#install) · [Load](#load-checkpoints) · [Extract](#extract-features) | [Linear probe](#downstream-train--val-selection--test) · [Fine-tune](#manifest-based-training--fine-tuning) | [Tests](#tests) · [Pretrain](#pretraining) |
+[Install](#install) &ensp; [Load](#load-checkpoints) &ensp; [Extract](#extract-features) &emsp; [Linear probe](#downstream-train--val-selection--test) &ensp; [Fine-tune](#manifest-based-training--fine-tuning) &emsp; [Tests](#tests) &ensp; [Pretrain](#pretraining)
 
 <a id="install"></a>
 
-### <img src="assets/section-1.svg" width="540" height="54" alt="1. Install">
+### <img src="assets/section-1.svg" width="540" height="36" alt="Install">
 
-| Platform | Python | Working directory |
-| :--- | :--- | :--- |
-| Linux | 3.10 | Repository root |
+Platform: **Linux** &ensp; Python: **3.10** &ensp; Working directory: **Repository root**
 
 ```bash
 python3.10 -m venv .venv
@@ -30,7 +26,7 @@ python -m pip install -c requirements/constraints-py310.txt -e ".[train,test]"
 
 <a id="load-checkpoints"></a>
 
-### <img src="assets/section-2.svg" width="540" height="54" alt="2. Load checkpoints">
+### <img src="assets/section-2.svg" width="540" height="36" alt="Load checkpoints">
 
 Both encoder checkpoints are included in `checkpoints/`.
 
@@ -51,7 +47,7 @@ with torch.inference_mode():
 
 <a id="extract-features"></a>
 
-### <img src="assets/section-3.svg" width="540" height="54" alt="3. Extract features">
+### <img src="assets/section-3.svg" width="540" height="36" alt="Extract features">
 
 Prepare the following files in `data/`:
 
@@ -73,7 +69,7 @@ done
 
 <a id="downstream-train--val-selection--test"></a>
 
-### <img src="assets/section-4.svg" width="540" height="54" alt="4. Downstream evaluation">
+### <img src="assets/section-4.svg" width="540" height="36" alt="Downstream evaluation">
 
 Reuse the original `finetune.py` pipeline:
 
@@ -97,7 +93,7 @@ Use new output paths when rerunning.
 
 <a id="manifest-based-training--fine-tuning"></a>
 
-### <img src="assets/section-5.svg" width="540" height="54" alt="5. Training &amp; fine-tuning">
+### <img src="assets/section-5.svg" width="540" height="36" alt="Training &amp; fine-tuning">
 
 Prepare `data/{train,val,test}.csv` with `Path,subject,label` columns.
 Each Path points to a `(ROI, time)` NumPy sample. See [data format](docs/DOWNSTREAM.md).
@@ -112,7 +108,7 @@ to train only the head. Adjust task settings in the generated YAML.
 
 <a id="tests"></a>
 
-### <img src="assets/section-6.svg" width="540" height="54" alt="6. Tests">
+### <img src="assets/section-6.svg" width="540" height="36" alt="Tests">
 
 ```bash
 python -m pip check
@@ -126,7 +122,7 @@ python -m pytest -q tests
 
 <a id="pretraining"></a>
 
-### <img src="assets/section-7.svg" width="540" height="54" alt="7. Pretraining">
+### <img src="assets/section-7.svg" width="540" height="36" alt="Pretraining">
 
 Set your data paths in `configs/pretrain_example.yaml`, then run:
 
