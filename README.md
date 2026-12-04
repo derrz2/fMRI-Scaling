@@ -26,7 +26,7 @@ python -m pip install -c requirements/constraints-py310.txt -e ".[train,test]"
 
 ### <img src="assets/section-2.svg" width="540" height="36" alt="Load checkpoints">
 
-Both encoder checkpoints are included in `checkpoints/`.
+The two checkpoints used for the final baseline comparisons in our paper are provided in this GitHub repository under `checkpoints/`. Additional checkpoints are available on Hugging Face.
 
 | Variant | Parameters | Feature dimension |
 | --- | ---: | ---: |
