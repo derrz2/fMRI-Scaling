@@ -1,12 +1,10 @@
-![A Scaling Study for fMRI Foundation Models](assets/header.svg)
+<img src="assets/paper-title.png" width="1394" alt="A Scaling Study for fMRI Foundation Models">
 
-<p><a href="https://arxiv.org/abs/2609.27232"><img src="assets/link-paper.svg" width="86" height="34" alt="Paper ↗"></a> <a href="https://derrz2.github.io/"><img src="assets/link-personal-website.svg" width="178" height="34" alt="Personal website"></a> <a href="https://fmriatlas.com/"><img src="assets/link-team.svg" width="187" height="34" alt="More from our team ↗"></a> <a href="#install"><img src="assets/link-quick-start.svg" width="118" height="34" alt="Quick start ↓"></a></p>
+<p align="center"><a href="https://arxiv.org/abs/2609.27232"><img src="assets/link-paper.svg" width="88" height="34" alt="Paper"></a> <a href="https://www.fmriatlas.com/models/scaling-study"><img src="assets/link-paper-website.svg" width="142" height="34" alt="Paper website"></a> <a href="https://derrz2.github.io/"><img src="assets/link-personal-website.svg" width="190" height="34" alt="Personal website"></a> <a href="https://fmriatlas.com/"><img src="assets/link-team.svg" width="198" height="34" alt="More from our team"></a> <a href="#install"><img src="assets/link-quick-start.svg" width="120" height="34" alt="Quick start"></a></p>
+
+<a href="assets/scaling-overview.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/scaling-overview.png"><img src="assets/scaling-overview.gif" width="1394" alt="Animated overview of compute scaling, NeuroJEPA, joint data-model scaling, and diminishing returns from repeated exposure"></picture></a>
 
 NeuroJEPA: pretrained fMRI encoders, feature extraction, and downstream evaluation.
-
-[![Figure 3: Training trajectories and data–model-size relationships during training.](assets/fig3.jpg)](assets/fig3.jpg)
-
-<p align="center"><sub>Figure 3 · Training trajectories and data–model-size relationships. Click to view the full-resolution figure.</sub></p>
 
 | Use the encoder | Evaluate downstream | Train & verify |
 | :--- | :--- | :--- |
