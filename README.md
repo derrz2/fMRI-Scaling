@@ -115,9 +115,6 @@ python scripts/verify_environment.py --device cuda --pretrain-smoke
 python -m pytest -q tests
 ```
 
-> 22 tests passed on Linux; CPU/CUDA loading and synthetic downstream workflows verified.
-> These checks do not reproduce paper metrics. Windows/multi-GPU are not verified.
-
 <a id="pretraining"></a>
 
 ### <img src="assets/section-7.svg" width="540" height="36" alt="Pretraining">
