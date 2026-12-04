@@ -1,4 +1,4 @@
-<img src="assets/paper-title.png" width="1394" alt="A Scaling Study for fMRI Foundation Models">
+<img src="assets/paper-title.png" width="1394" alt="A Scaling Study for fMRI Foundation Models"><br><img src="assets/title-divider.svg" width="1394" height="12" alt="">
 
 <p align="center"><a href="https://arxiv.org/abs/2609.27232"><img src="assets/link-paper.svg" width="88" height="34" alt="Paper"></a> <a href="https://www.fmriatlas.com/models/scaling-study"><img src="assets/link-paper-website.svg" width="142" height="34" alt="Paper website"></a> <a href="https://derrz2.github.io/"><img src="assets/link-personal-website.svg" width="190" height="34" alt="Personal website"></a> <a href="https://fmriatlas.com/"><img src="assets/link-team.svg" width="198" height="34" alt="More from our team"></a> <a href="#install"><img src="assets/link-quick-start.svg" width="120" height="34" alt="Quick start"></a></p>
 
