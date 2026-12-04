@@ -6,8 +6,6 @@
 
 NeuroJEPA: pretrained fMRI encoders, feature extraction, and downstream evaluation.
 
-[Install](#install) &ensp; [Load](#load-checkpoints) &ensp; [Extract](#extract-features) &emsp; [Linear probe](#downstream-train--val-selection--test) &ensp; [Fine-tune](#manifest-based-training--fine-tuning) &emsp; [Tests](#tests) &ensp; [Pretrain](#pretraining)
-
 <a id="install"></a>
 
 ### <img src="assets/section-1.svg" width="540" height="36" alt="Install">
@@ -133,3 +131,33 @@ python pretrain.py --config configs/pretrain_example.yaml --output_dir outputs/p
 ---
 
 [Third-party notices](THIRD_PARTY_NOTICES.md) · Project-wide license and paper citation pending.
+
+<a id="repository-layout"></a>
+
+### <img src="assets/section-8.svg" width="540" height="36" alt="Repository Layout">
+
+```text
+fMRI-Scaling/
+├── checkpoints/       # Pretrained 2.65M and 10.42M encoder weights
+├── neurojepa/         # Public API for loading pretrained encoders
+│   └── configs/       # Encoder specifications and checkpoint metadata
+├── examples/          # Feature extraction and train/val/test linear probing
+├── configs/           # Pretraining and downstream configuration templates
+│   └── backbone/      # Vision Transformer backbone settings
+├── src/               # Core training and evaluation implementation
+│   ├── data/          # Datasets, data loaders, and fMRI augmentations
+│   ├── models/        # NeuroJEPA model and training objectives
+│   │   ├── backbone/  # Vision Transformer encoders
+│   │   ├── layer/     # Attention, normalization, and positional embeddings
+│   │   └── lejepa/    # Bundled statistical tests used by SIGReg
+│   ├── distributed/   # DDP and FSDP training helpers
+│   └── utils/         # Checkpointing, optimization, and logging
+├── scripts/           # Configuration generation and environment verification
+├── tests/             # Tests for loading, configuration, and user workflows
+├── requirements/      # Dependency constraints and Linux environment lock
+├── docs/              # Environment setup and downstream data-format guides
+├── assets/            # README figures, animation, logos, and headings
+├── LICENSES/          # Retained third-party license text
+├── pretrain.py        # Pretraining entry point
+└── finetune.py        # Downstream probing and fine-tuning entry point
+```
